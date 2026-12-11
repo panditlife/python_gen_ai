@@ -1,0 +1,4 @@
+ProductName | Price 
+apple | 20
+mango | 25
+banana | 12
