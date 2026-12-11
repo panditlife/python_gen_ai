@@ -1,0 +1,8 @@
+def add(a : int| float,b : int|float)-> int|float:
+    return a+b
+
+def subtract(a : int| float,b : int|float)-> int|float:
+    return a-b
+
+def square(n:int|float)-> int|float:
+    return n*n
