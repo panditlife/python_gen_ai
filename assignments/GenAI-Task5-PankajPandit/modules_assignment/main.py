@@ -1,5 +1,6 @@
 import Math_utils
 from Math_utils import square
+import string_utils
 import shop_package.discount as disc
 import shop_package.billing as bill
 from shop_package.billing import calculate_total
@@ -13,7 +14,7 @@ print(f"{a} - {b} = {Math_utils.subtract(a,b)}")
 print(f"square of {n} : {square(n)}")
 
 
-import string_utils
+
 text = "My name is pankaj"
 print(f"first letter capitalized for each word: {string_utils.capitalize_words(text)}")
 print(f"reverse of string is : {string_utils.reverse_string(text)}")
