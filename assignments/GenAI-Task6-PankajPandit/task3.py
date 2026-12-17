@@ -7,7 +7,7 @@ Take age input from user.
 Use try except to catch and print the custom error message.
 """
 
-def check_age(age):
+def check_age(age:int|float)->int|float|None:
     if age<1 or age>120:
         raise ValueError("Age must be between 1 and 120")
     return age
